@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: "Fresh Red Apples",
+    category: "Fruits",
+    price: 180,
+    image: "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=500",
+    description: "Fresh and juicy red apples.",
+  },
+  {
+    id: 2,
+    name: "Fresh Bananas",
+    category: "Fruits",
+    price: 60,
+    image: "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500",
+    description: "Naturally sweet fresh bananas.",
+  },
+  {
+    id: 3,
+    name: "Fresh Tomatoes",
+    category: "Vegetables",
+    price: 40,
+    image: "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500",
+    description: "Farm fresh red tomatoes.",
+  },
+  {
+    id: 4,
+    name: "Fresh Broccoli",
+    category: "Vegetables",
+    price: 90,
+    image: "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=500",
+    description: "Healthy green broccoli.",
+  },
+  {
+    id: 5,
+    name: "Fresh Milk",
+    category: "Dairy",
+    price: 55,
+    image: "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=500",
+    description: "Fresh and nutritious milk.",
+  },
+  {
+    id: 6,
+    name: "Organic Cheese",
+    category: "Dairy",
+    price: 150,
+    image: "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=500",
+    description: "Delicious fresh cheese.",
+  },
+  {
+    id: 7,
+    name: "Organic Almonds",
+    category: "Organic",
+    price: 250,
+    image: "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=500",
+    description: "Nutritious crunchy almonds.",
+  },
+  {
+    id: 8,
+    name: "Fresh Strawberries",
+    category: "Fruits",
+    price: 120,
+    image: "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=500",
+    description: "Sweet and fresh strawberries.",
+  },
+];
+
+export default products;
